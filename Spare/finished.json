@@ -1,0 +1,62 @@
+[
+  {
+    "item": "Ankle",
+    "color": "Bio-Black",
+    "size": "S - 80CM",
+    "qty": 10,
+    "addStock": 10,
+    "delivered": 0,
+    "date": "2025-10-17",
+    "id": 1760686607080
+  },
+  {
+    "item": "Ankle",
+    "color": "Bio-Black",
+    "size": "04 M 85CM",
+    "qty": 10,
+    "addStock": 0,
+    "delivered": 0,
+    "date": "2025-10-17",
+    "id": 1760686637063
+  },
+  {
+    "item": "Capri",
+    "color": "Bio-White",
+    "size": "12 7XL 140CM",
+    "qty": 10,
+    "addStock": 0,
+    "delivered": 0,
+    "date": "2025-10-17",
+    "id": 1760686663336
+  },
+  {
+    "item": "Capri",
+    "color": "Bio-White",
+    "size": "13 8XL 150CM",
+    "qty": 10,
+    "addStock": 0,
+    "delivered": 0,
+    "date": "2025-10-17",
+    "id": 1760686679688
+  },
+  {
+    "item": "Ankle",
+    "color": "Bio-Black",
+    "size": "06 XL 95CM",
+    "qty": 12,
+    "addStock": 0,
+    "delivered": 0,
+    "date": "2025-10-17",
+    "id": 1760687911720
+  },
+  {
+    "item": "Ankle",
+    "color": "Bio-Black",
+    "size": "S - 80CM",
+    "qty": -5,
+    "addStock": 0,
+    "delivered": 5,
+    "date": "2025-10-31",
+    "id": 1761899897149
+  }
+]

@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "username": "admin",
+        "password": "$2b$10$uHtdTuzVdm.zpUlG7IWVUemEpf.ucu0ZxCOb7yz2g24LPnnyRTFJu"
+    },
+    {
+        "id": 2,
+        "username": "newuser",
+        "password": "$2b$10$NEW_HASH_FOR_USER123"
+    }
+]

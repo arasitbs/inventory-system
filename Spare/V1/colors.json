@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "Bio-Black"
+  },
+  {
+    "id": 2,
+    "name": "Bio-Navy"
+  },
+  {
+    "id": 3,
+    "name": "Bio-Magenta"
+  },
+  {
+    "id": 4,
+    "name": "Bio-Maroon"
+  },
+  {
+    "name": "Bio-Steel Grey",
+    "id": 5
+  },
+  {
+    "name": "Bio-Coffee Brown",
+    "id": 6
+  },
+  {
+    "id": 7,
+    "name": "Bio-White"
+  },
+  {
+    "name": "Bio-Royal Blue",
+    "id": 8
+  },
+  {
+    "id": 9,
+    "name": "Black"
+  },
+  {
+    "id": 10,
+    "name": "Navy"
+  },
+  {
+    "id": 12,
+    "name": "Green"
+  },
+  {
+    "name": "Bio-Rose Pink",
+    "id": 13
+  },
+  {
+    "name": "Bio-Light Grey",
+    "id": 14
+  },
+  {
+    "name": "Coffee Brown",
+    "id": 15
+  },
+  {
+    "name": "Bio-Grey",
+    "id": 16
+  },
+  {
+    "name": "Bio-Yellow",
+    "id": 17
+  },
+  {
+    "name": "Bio-Mehendi Green",
+    "id": 18
+  },
+  {
+    "name": "Bio-Pink",
+    "id": 19
+  },
+  {
+    "id": 20,
+    "name": "Bio-Skin"
+  },
+  {
+    "name": "Bio-Dark Grey",
+    "id": 21
+  },
+  {
+    "name": "Bio-Dark Pink",
+    "id": 22
+  }
+]

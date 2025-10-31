@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Ankle",
+    "id": 1
+  },
+  {
+    "name": "Capri",
+    "id": 2
+  },
+  {
+    "id": 3,
+    "name": "Pocket-Capri"
+  },
+  {
+    "id": 4,
+    "name": "Pocket-Ankle"
+  },
+  {
+    "id": 5,
+    "name": "IE Brief"
+  },
+  {
+    "id": 6,
+    "name": "3P Bio SkullCap"
+  },
+  {
+    "id": 7,
+    "name": "4P SUR SkullCap"
+  },
+  {
+    "id": 8,
+    "name": "Top Elastic Plain"
+  },
+  {
+    "id": 9,
+    "name": "KidsBioCapri3/4"
+  },
+  {
+    "id": 10,
+    "name": "T/E M-mesh"
+  },
+  {
+    "id": 11,
+    "name": "Eye brief"
+  }
+]

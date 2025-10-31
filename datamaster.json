@@ -1,0 +1,116 @@
+[
+  {
+    "item": "Ankle",
+    "color": "Bio-Black",
+    "size": "S",
+    "id": 1
+  },
+  {
+    "id": 2,
+    "item": "Capri",
+    "color": "Bio-Navy",
+    "size": "04 M 85CM"
+  },
+  {
+    "id": 3,
+    "item": "Pocket-Capri",
+    "color": "Bio-Magenta",
+    "size": "05 L 90CM"
+  },
+  {
+    "id": 4,
+    "item": "Pocket-Ankle",
+    "color": "Bio-Maroon",
+    "size": "06 XL 95CM"
+  },
+  {
+    "id": 5,
+    "item": "IE Brief",
+    "color": "Bio-Stl.Gray",
+    "size": "07 2XL 100CM"
+  },
+  {
+    "id": 8,
+    "item": "Top Elastic Plain",
+    "color": "Bio-Royal blue",
+    "size": "10 5XL 120CM"
+  },
+  {
+    "id": 9,
+    "item": "KidsBioCapri3/4",
+    "color": "Black",
+    "size": "11 6XL 130CM"
+  },
+  {
+    "id": 10,
+    "item": "T/E M-mesh",
+    "color": "Navy",
+    "size": "12 7XL 140CM"
+  },
+  {
+    "id": 11,
+    "item": "Eye brief",
+    "color": "peach",
+    "size": "13 8XL 150CM"
+  },
+  {
+    "id": 14,
+    "item": "",
+    "color": "Bio L. Grey",
+    "size": "01 70CM"
+  },
+  {
+    "id": 15,
+    "item": "",
+    "color": "C.Brown",
+    "size": "02 75CM"
+  },
+  {
+    "id": 16,
+    "item": "",
+    "color": "Bio Grey",
+    "size": "16 40CM"
+  },
+  {
+    "id": 17,
+    "item": "",
+    "color": "Bio yellow",
+    "size": "17 45CM"
+  },
+  {
+    "id": 18,
+    "item": "",
+    "color": "Bio .M.Green",
+    "size": "18 50CM"
+  },
+  {
+    "id": 19,
+    "item": "",
+    "color": "Bio pink",
+    "size": "19 55CM"
+  },
+  {
+    "id": 20,
+    "item": "",
+    "color": "Bio-Skin",
+    "size": "20 60CM"
+  },
+  {
+    "id": 21,
+    "item": "",
+    "color": "",
+    "size": "21 65CM"
+  },
+  {
+    "id": 22,
+    "item": "",
+    "color": "",
+    "size": "22 70CM"
+  },
+  {
+    "id": 23,
+    "item": "",
+    "color": "",
+    "size": "23 75CM"
+  }
+]
